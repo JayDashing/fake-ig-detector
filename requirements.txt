@@ -1,0 +1,22 @@
+# XGBoost-Based Detection of Fake Instagram Accounts
+# ─────────────────────────────────────────────────────
+# Install:  pip install -r requirements.txt
+
+# Core ML
+xgboost>=2.0.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Dashboard
+streamlit>=1.28.0
+
+# Hyper-parameter tuning (optional)
+optuna>=3.3.0
+
+# Utilities
+tqdm>=4.65.0

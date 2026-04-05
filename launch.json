@@ -1,0 +1,63 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EDA",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/eda.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Train Model",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/train.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Predict — Single (example)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/predict.py",
+      "args": [
+        "--single",
+        "{\"profile pic\":0,\"#followers\":50,\"#follows\":900,\"#posts\":2,\"description length\":0,\"external URL\":0,\"private\":0,\"nums/length username\":0.4,\"fullname words\":1,\"nums/length fullname\":0,\"name==username\":0,\"followers_following_ratio\":0.056}"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Predict — Batch CSV",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/predict.py",
+      "args": [
+        "--input",  "data/instagram_accounts.csv",
+        "--output", "outputs/predictions.csv"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Tune Hyperparameters",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/tune.py",
+      "args": ["--trials", "50"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Streamlit Dashboard",
+      "type": "python",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "${workspaceFolder}/src/app.py"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
